@@ -7,4 +7,5 @@
 - ProductionManager: Builds units, structures and researches upgrades according to either a build order or the macro cycle
 - ScoutManager: Responsible for scouting the map
 - WorkerManager*: Primarily responsible for distributing workers and keeping track of their tasks
+
 Starred (*) classes are global and can be accessed anywhere in the code
